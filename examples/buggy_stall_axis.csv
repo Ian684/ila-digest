@@ -1,0 +1,14 @@
+Sample in Buffer,m_axis_tvalid,m_axis_tready,m_axis_tlast,m_axis_tdata
+Radix - UNSIGNED,BIN,BIN,BIN,HEX
+0,1,1,0,01
+1,1,0,0,02
+2,1,0,0,02
+3,1,0,0,02
+4,1,0,0,03
+5,0,0,0,03
+6,1,1,0,04
+7,1,1,0,05
+8,1,0,0,06
+9,1,0,0,06
+10,1,0,0,06
+11,1,0,0,06

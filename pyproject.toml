@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ila-digest"
+version = "0.1.0"
+description = "Zero-dependency Vivado ILA CSV AXI4-Stream capture decoder, stall analyzer, and deadlock detector"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+ila-digest = "ila_digest.cli:main"
